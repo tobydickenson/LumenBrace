@@ -14,3 +14,7 @@ Each brace requires:
 `printme/y_brace.stl` is the right height for the extrusions along the left and right of the machine, bracing in the y direction.
 
 I am currently testing with 4 x_brace parts, and 2 y_brace parts.
+
+## Printing advice
+
+Use a sufficient number of walls that the screw clamping areas have a solid fill and are connected to the outer wall.
